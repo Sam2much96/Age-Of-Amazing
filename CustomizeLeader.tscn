@@ -1,0 +1,479 @@
+[gd_scene load_steps=7 format=2]
+
+[ext_resource path="res://default_aow_theme.theme" type="Theme" id=1]
+[ext_resource path="res://Resources/portraits/portrait_1_142x177_px.jpg" type="Texture" id=2]
+[ext_resource path="res://Scripts/CustomizeLeader.gd" type="Script" id=3]
+[ext_resource path="res://Resources/illustrations/opening_dialog.jpg" type="Texture" id=4]
+
+[sub_resource type="Animation" id=1]
+resource_name = "OPENING"
+length = 3.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("OpeningText:rect_position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 2.4 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Vector2( 351, 793 ), Vector2( 351, 146 ) ]
+}
+tracks/1/type = "method"
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 3 ),
+"transitions": PoolRealArray( 1 ),
+"values": [ {
+"args": [  ],
+"method": "startGame"
+} ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("OpeningText:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Panel4:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Panel2:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("MarginContainer:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+
+[sub_resource type="Animation" id=2]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/path = NodePath("OpeningText:rect_position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 351, 793 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("OpeningText:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ false ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Panel4:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("Panel2:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("MarginContainer:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 1,
+"values": [ true ]
+}
+
+[node name="LeaderCustomize" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 3 )
+
+[node name="TextureRect" type="TextureRect" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+rect_scale = Vector2( 0.309123, 0.309123 )
+texture = ExtResource( 4 )
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+margin_right = 906.0
+margin_bottom = 582.0
+
+[node name="customize_leader" type="Panel" parent="MarginContainer"]
+modulate = Color( 1, 1, 1, 0.564706 )
+margin_right = 906.0
+margin_bottom = 582.0
+
+[node name="customize_leader2" type="Control" parent="MarginContainer"]
+margin_right = 906.0
+margin_bottom = 582.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/customize_leader2"]
+margin_left = 170.0
+margin_top = 16.0
+margin_right = 2650.0
+margin_bottom = 3201.0
+
+[node name="Label" type="Label" parent="MarginContainer/customize_leader2/VBoxContainer"]
+margin_right = 2480.0
+margin_bottom = 35.0
+theme = ExtResource( 1 )
+text = "Step 1: Customize Leader"
+
+[node name="Label2" type="Label" parent="MarginContainer/customize_leader2/VBoxContainer"]
+margin_top = 39.0
+margin_right = 2480.0
+margin_bottom = 74.0
+theme = ExtResource( 1 )
+text = "Portrait"
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/customize_leader2/VBoxContainer"]
+margin_top = 78.0
+margin_right = 2480.0
+margin_bottom = 255.0
+texture = ExtResource( 2 )
+stretch_mode = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/customize_leader2/VBoxContainer"]
+margin_top = 259.0
+margin_right = 2480.0
+margin_bottom = 307.0
+
+[node name="Button" type="Button" parent="MarginContainer/customize_leader2/VBoxContainer/HBoxContainer"]
+margin_right = 40.0
+margin_bottom = 48.0
+text = "next"
+
+[node name="Button2" type="Button" parent="MarginContainer/customize_leader2/VBoxContainer/HBoxContainer"]
+margin_left = 44.0
+margin_right = 84.0
+margin_bottom = 48.0
+text = "prev
+
+"
+
+[node name="Label3" type="Label" parent="MarginContainer/customize_leader2/VBoxContainer"]
+margin_top = 311.0
+margin_right = 2480.0
+margin_bottom = 384.0
+theme = ExtResource( 1 )
+text = "Race
+"
+
+[node name="OptionButton" type="OptionButton" parent="MarginContainer/customize_leader2/VBoxContainer"]
+margin_top = 388.0
+margin_right = 2480.0
+margin_bottom = 408.0
+text = "halfling"
+
+[node name="Label4" type="Label" parent="MarginContainer/customize_leader2/VBoxContainer"]
+margin_top = 412.0
+margin_right = 2480.0
+margin_bottom = 494.0
+text = "
+
+
+
+"
+
+[node name="Panel2" type="Panel" parent="."]
+modulate = Color( 1, 1, 1, 0.741176 )
+margin_left = 936.0
+margin_top = 7.0
+margin_right = 1206.0
+margin_bottom = 475.0
+
+[node name="Panel4" type="Control" parent="."]
+margin_right = 40.0
+margin_bottom = 40.0
+
+[node name="Panel3" type="Panel" parent="Panel4"]
+modulate = Color( 1, 1, 1, 0.705882 )
+margin_left = 5.0
+margin_top = 500.0
+margin_right = 968.0
+margin_bottom = 578.0
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Panel4"]
+margin_left = 181.0
+margin_top = 534.0
+margin_right = 480.0
+margin_bottom = 554.0
+
+[node name="Button" type="Button" parent="Panel4/HBoxContainer2"]
+margin_right = 43.0
+margin_bottom = 20.0
+text = "clear"
+
+[node name="Button2" type="Button" parent="Panel4/HBoxContainer2"]
+margin_left = 47.0
+margin_right = 103.0
+margin_bottom = 20.0
+text = "default"
+
+[node name="Button3" type="Button" parent="Panel4/HBoxContainer2"]
+margin_left = 107.0
+margin_right = 148.0
+margin_bottom = 20.0
+text = "back"
+
+[node name="startButton" type="Button" parent="Panel4/HBoxContainer2"]
+margin_left = 152.0
+margin_right = 193.0
+margin_bottom = 20.0
+text = "start"
+
+[node name="skill_points" type="Panel" parent="."]
+visible = false
+margin_left = 33.0
+margin_top = 34.0
+margin_right = 729.0
+margin_bottom = 459.0
+
+[node name="Label" type="Label" parent="skill_points"]
+margin_left = 173.0
+margin_top = -34.0
+margin_right = 489.0
+margin_bottom = 1.0
+theme = ExtResource( 1 )
+text = "Step 2: Assign Skill Points"
+
+[node name="Label2" type="Label" parent="skill_points"]
+margin_left = 174.0
+margin_top = 24.0
+margin_right = 490.0
+margin_bottom = 59.0
+theme = ExtResource( 1 )
+text = "skill points 0/25"
+
+[node name="Label3" type="Label" parent="skill_points"]
+margin_left = 66.0
+margin_top = 74.0
+margin_right = 171.0
+margin_bottom = 88.0
+text = "Leader Statistics"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="skill_points/Label3"]
+margin_left = -10.0
+margin_top = 21.0
+margin_right = 146.0
+margin_bottom = 61.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="skill_points/Label3/VBoxContainer"]
+margin_right = 185.0
+margin_bottom = 20.0
+
+[node name="Label" type="Label" parent="skill_points/Label3/VBoxContainer/HBoxContainer"]
+margin_top = 3.0
+margin_right = 108.0
+margin_bottom = 17.0
+text = "Attack    3+ 0 = 3"
+
+[node name="Button" type="Button" parent="skill_points/Label3/VBoxContainer/HBoxContainer"]
+margin_left = 112.0
+margin_right = 132.0
+margin_bottom = 20.0
+text = "<"
+
+[node name="Button2" type="Button" parent="skill_points/Label3/VBoxContainer/HBoxContainer"]
+margin_left = 136.0
+margin_right = 156.0
+margin_bottom = 20.0
+text = ">"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="skill_points/Label3/VBoxContainer"]
+margin_top = 24.0
+margin_right = 185.0
+margin_bottom = 44.0
+
+[node name="Label" type="Label" parent="skill_points/Label3/VBoxContainer/HBoxContainer2"]
+margin_top = 3.0
+margin_right = 121.0
+margin_bottom = 17.0
+text = "Defense    3+ 0 = 3"
+
+[node name="Button" type="Button" parent="skill_points/Label3/VBoxContainer/HBoxContainer2"]
+margin_left = 125.0
+margin_right = 145.0
+margin_bottom = 20.0
+text = "<"
+
+[node name="Button2" type="Button" parent="skill_points/Label3/VBoxContainer/HBoxContainer2"]
+margin_left = 149.0
+margin_right = 169.0
+margin_bottom = 20.0
+text = ">"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="skill_points/Label3/VBoxContainer"]
+margin_top = 48.0
+margin_right = 185.0
+margin_bottom = 68.0
+
+[node name="Label" type="Label" parent="skill_points/Label3/VBoxContainer/HBoxContainer3"]
+margin_top = 3.0
+margin_right = 120.0
+margin_bottom = 17.0
+text = "Damage    3+ 0 = 3"
+
+[node name="Button" type="Button" parent="skill_points/Label3/VBoxContainer/HBoxContainer3"]
+margin_left = 124.0
+margin_right = 144.0
+margin_bottom = 20.0
+text = "<"
+
+[node name="Button2" type="Button" parent="skill_points/Label3/VBoxContainer/HBoxContainer3"]
+margin_left = 148.0
+margin_right = 168.0
+margin_bottom = 20.0
+text = ">"
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="skill_points/Label3/VBoxContainer"]
+margin_top = 72.0
+margin_right = 185.0
+margin_bottom = 92.0
+
+[node name="Label" type="Label" parent="skill_points/Label3/VBoxContainer/HBoxContainer4"]
+margin_top = 3.0
+margin_right = 137.0
+margin_bottom = 17.0
+text = "Resistance    3+ 0 = 3"
+
+[node name="Button" type="Button" parent="skill_points/Label3/VBoxContainer/HBoxContainer4"]
+margin_left = 141.0
+margin_right = 161.0
+margin_bottom = 20.0
+text = "<"
+
+[node name="Button2" type="Button" parent="skill_points/Label3/VBoxContainer/HBoxContainer4"]
+margin_left = 165.0
+margin_right = 185.0
+margin_bottom = 20.0
+text = ">"
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="skill_points/Label3/VBoxContainer"]
+margin_top = 96.0
+margin_right = 185.0
+margin_bottom = 116.0
+
+[node name="Label" type="Label" parent="skill_points/Label3/VBoxContainer/HBoxContainer5"]
+margin_top = 3.0
+margin_right = 94.0
+margin_bottom = 17.0
+text = "Hits    3+ 0 = 3"
+
+[node name="Button" type="Button" parent="skill_points/Label3/VBoxContainer/HBoxContainer5"]
+margin_left = 98.0
+margin_right = 118.0
+margin_bottom = 20.0
+text = "<"
+
+[node name="Button2" type="Button" parent="skill_points/Label3/VBoxContainer/HBoxContainer5"]
+margin_left = 122.0
+margin_right = 142.0
+margin_bottom = 20.0
+text = ">"
+
+[node name="HBoxContainer6" type="HBoxContainer" parent="skill_points/Label3/VBoxContainer"]
+margin_top = 120.0
+margin_right = 185.0
+margin_bottom = 140.0
+
+[node name="Label" type="Label" parent="skill_points/Label3/VBoxContainer/HBoxContainer6"]
+margin_top = 3.0
+margin_right = 110.0
+margin_bottom = 17.0
+text = "Moves    3+ 0 = 3"
+
+[node name="Button" type="Button" parent="skill_points/Label3/VBoxContainer/HBoxContainer6"]
+margin_left = 114.0
+margin_right = 134.0
+margin_bottom = 20.0
+text = "<"
+
+[node name="Button2" type="Button" parent="skill_points/Label3/VBoxContainer/HBoxContainer6"]
+margin_left = 138.0
+margin_right = 158.0
+margin_bottom = 20.0
+text = ">"
+
+[node name="OpeningText" type="Label" parent="."]
+visible = false
+margin_left = 351.0
+margin_top = 793.0
+margin_right = 746.0
+margin_bottom = 980.0
+theme = ExtResource( 1 )
+text = "A Storm Rages. Elwyn is dead. 
+Julia within the valley of wonders. 
+Though all the forces of  the storm
+combine , our course is right so i
+shall  weather it"
+align = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+anims/OPENING = SubResource( 1 )
+anims/RESET = SubResource( 2 )
+
+[connection signal="pressed" from="Panel4/HBoxContainer2/startButton" to="." method="_on_startButton_pressed"]

@@ -1,0 +1,23 @@
+# ignore ALL files in ANY directory named android
+**/android
+*/android
+
+# ignore ALL .cfg Export Preset file updates
+
+**/source_code/export_presets.cfg
+
+
+
+
+*/source_code/android/
+**/source_code/.imports/
+
+# All Import files
+*.md5
+*.stex
+*.import
+*.hdr
+
+*.kra
+
+
