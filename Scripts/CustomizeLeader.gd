@@ -11,6 +11,7 @@
 # (1) set race options
 # (2) set ui transition between steps 1 -4 Ui
 # (3) connect scene to main scene
+# (4) Customize ui to fit inside mobile screen
 # *************************************************
 
 extends Control

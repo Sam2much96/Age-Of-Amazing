@@ -97,8 +97,10 @@ anchor_left = 0.0917969
 anchor_top = 0.00166667
 anchor_right = 0.0917969
 anchor_bottom = 0.00166667
-margin_right = 10261.0
-margin_bottom = 2480.0
+margin_left = 94.0
+margin_top = 1.0
+margin_right = 10355.0
+margin_bottom = 2481.0
 rect_scale = Vector2( 0.26, 0.26 )
 texture = ExtResource( 1 )
 __meta__ = {
@@ -110,10 +112,10 @@ anchor_left = 1.03223
 anchor_top = 0.00166667
 anchor_right = 1.03223
 anchor_bottom = 0.00166667
-margin_left = -10.0
-margin_top = 7.0
-margin_right = 10251.0
-margin_bottom = 2487.0
+margin_left = 1047.0
+margin_top = 8.0
+margin_right = 11308.0
+margin_bottom = 2488.0
 rect_scale = Vector2( 0.26, 0.26 )
 texture = ExtResource( 5 )
 __meta__ = {
@@ -125,10 +127,10 @@ anchor_left = 0.0869141
 anchor_top = 0.00333333
 anchor_right = 0.0869141
 anchor_bottom = 0.00333333
-margin_left = 1197.0
-margin_top = -1.0
-margin_right = 11458.0
-margin_bottom = 2479.0
+margin_left = 1286.0
+margin_top = 1.0
+margin_right = 11547.0
+margin_bottom = 2481.0
 rect_scale = Vector2( 0.26, 0.26 )
 texture = ExtResource( 6 )
 __meta__ = {
@@ -154,21 +156,22 @@ Inhumanity Studios
 align = 1
 
 [node name="MarginContainer" type="MarginContainer" parent="."]
-margin_left = -4.0
-margin_top = 442.0
-margin_right = 1021.0
-margin_bottom = 584.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+margin_top = -32.0
+margin_bottom = 32.0
 
 [node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer"]
-margin_right = 1025.0
-margin_bottom = 142.0
+margin_right = 1024.0
+margin_bottom = 64.0
 alignment = 1
 
 [node name="ScenerioButton" type="TextureButton" parent="MarginContainer/HBoxContainer"]
 unique_name_in_owner = true
 margin_left = 100.0
 margin_right = 164.0
-margin_bottom = 142.0
+margin_bottom = 64.0
 texture_normal = ExtResource( 2 )
 
 [node name="Label" type="Label" parent="MarginContainer/HBoxContainer/ScenerioButton"]
@@ -181,16 +184,16 @@ text = "scenerio"
 
 [node name="LabelSpacer" type="Label" parent="MarginContainer/HBoxContainer"]
 margin_left = 168.0
-margin_top = 64.0
+margin_top = 25.0
 margin_right = 264.0
-margin_bottom = 78.0
+margin_bottom = 39.0
 text = "                        "
 
 [node name="CampaignButton" type="TextureButton" parent="MarginContainer/HBoxContainer"]
 unique_name_in_owner = true
 margin_left = 268.0
 margin_right = 332.0
-margin_bottom = 142.0
+margin_bottom = 64.0
 texture_normal = ExtResource( 2 )
 
 [node name="Label2" type="Label" parent="MarginContainer/HBoxContainer/CampaignButton"]
@@ -203,16 +206,16 @@ text = "Campaign"
 
 [node name="LabelSpacer2" type="Label" parent="MarginContainer/HBoxContainer"]
 margin_left = 336.0
-margin_top = 64.0
+margin_top = 25.0
 margin_right = 444.0
-margin_bottom = 78.0
+margin_bottom = 39.0
 text = "                           "
 
 [node name="HelpButton" type="TextureButton" parent="MarginContainer/HBoxContainer"]
 unique_name_in_owner = true
 margin_left = 448.0
 margin_right = 512.0
-margin_bottom = 142.0
+margin_bottom = 64.0
 texture_normal = ExtResource( 2 )
 
 [node name="Label3" type="Label" parent="MarginContainer/HBoxContainer/HelpButton"]
@@ -225,16 +228,16 @@ text = "Help"
 
 [node name="LabelSpacer3" type="Label" parent="MarginContainer/HBoxContainer"]
 margin_left = 516.0
-margin_top = 64.0
+margin_top = 25.0
 margin_right = 644.0
-margin_bottom = 78.0
+margin_bottom = 39.0
 text = "                                "
 
 [node name="OptionsButton" type="TextureButton" parent="MarginContainer/HBoxContainer"]
 unique_name_in_owner = true
 margin_left = 648.0
 margin_right = 712.0
-margin_bottom = 142.0
+margin_bottom = 64.0
 texture_normal = ExtResource( 2 )
 
 [node name="Label4" type="Label" parent="MarginContainer/HBoxContainer/OptionsButton"]
@@ -247,16 +250,16 @@ text = "Options"
 
 [node name="LabelSpacer4" type="Label" parent="MarginContainer/HBoxContainer"]
 margin_left = 716.0
-margin_top = 64.0
+margin_top = 25.0
 margin_right = 856.0
-margin_bottom = 78.0
+margin_bottom = 39.0
 text = "                                   "
 
 [node name="QuitButton" type="TextureButton" parent="MarginContainer/HBoxContainer"]
 unique_name_in_owner = true
 margin_left = 860.0
 margin_right = 924.0
-margin_bottom = 142.0
+margin_bottom = 64.0
 texture_normal = ExtResource( 2 )
 
 [node name="Label5" type="Label" parent="MarginContainer/HBoxContainer/QuitButton"]

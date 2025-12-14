@@ -8,6 +8,34 @@
 
 config_version=4
 
+_global_script_classes=[ {
+"base": "Node2D",
+"class": "CController",
+"language": "GDScript",
+"path": "res://Scripts/main.gd"
+}, {
+"base": "Node",
+"class": "Combat",
+"language": "GDScript",
+"path": "res://Scripts/Combat.gd"
+}, {
+"base": "Resource",
+"class": "CombatantDefinition",
+"language": "GDScript",
+"path": "res://CombatantDefinition.gd"
+}, {
+"base": "Resource",
+"class": "SkillDefinition",
+"language": "GDScript",
+"path": "res://SkillDefinition.gd"
+} ]
+_global_script_class_icons={
+"CController": "",
+"Combat": "",
+"CombatantDefinition": "",
+"SkillDefinition": ""
+}
+
 [application]
 
 config/name="AOW"
@@ -16,7 +44,13 @@ config/icon="res://icon.png"
 
 [autoload]
 
-Music="*res://Music.tscn"
+Music="*res://singletons/Music.tscn"
+SkillDatabase="*res://singletons/Skill_database.tscn"
+CombatDatabase="*res://singletons/Combat_database.tscn"
+
+[display]
+
+mouse_cursor/custom_image="res://Resources/buttons/mouse_coursor_1_32x32.png"
 
 [gui]
 

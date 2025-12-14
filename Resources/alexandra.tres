@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://Resources/player_64x64_px.png" type="Texture" id=1]
+[ext_resource path="res://CombatantDefinition.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+name = "Alexandra"
+class_t = 2
+class_m = 0
+max_hp = 1
+movement = 3
+initiative = 1
+icon = ExtResource( 1 )
+skills = [  ]

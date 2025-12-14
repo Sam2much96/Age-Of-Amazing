@@ -1,0 +1,10 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://Scripts/Combat_database.gd" type="Script" id=1]
+[ext_resource path="res://Resources/alexandra.tres" type="Resource" id=2]
+[ext_resource path="res://Resources/Bob.tres" type="Resource" id=3]
+
+[node name="Combat_database" type="Node"]
+script = ExtResource( 1 )
+combatants = ExtResource( 2 )
+combatant2 = ExtResource( 3 )
